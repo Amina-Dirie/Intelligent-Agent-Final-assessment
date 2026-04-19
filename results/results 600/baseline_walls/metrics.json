@@ -1,0 +1,13 @@
+{
+    "experiment_name": "baseline_walls",
+    "model_variant": "baseline",
+    "memory_size": 100000,
+    "use_walls": true,
+    "episodes": 600,
+    "average_last_100": 31.5,
+    "max_score": 72,
+    "record": 72,
+    "total_episodes": 600,
+    "training_time_seconds": 863.7070984840393,
+    "device": "cpu"
+}

@@ -1,0 +1,8 @@
+{
+    "experiment_name": "baseline",
+    "episodes": 500,
+    "average_last_100": 30.01,
+    "max_score": 74,
+    "record": 74,
+    "total_episodes": 500
+}

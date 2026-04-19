@@ -1,0 +1,13 @@
+{
+    "experiment_name": "mem_small_25000",
+    "model_variant": "baseline",
+    "memory_size": 25000,
+    "use_walls": false,
+    "episodes": 600,
+    "average_last_100": 33.61,
+    "max_score": 97,
+    "record": 97,
+    "total_episodes": 600,
+    "training_time_seconds": 1413.6526517868042,
+    "device": "cuda"
+}

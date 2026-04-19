@@ -1,0 +1,13 @@
+{
+    "experiment_name": "nn_var3_wide",
+    "model_variant": "nn_var3_wide",
+    "memory_size": 100000,
+    "use_walls": false,
+    "episodes": 500,
+    "average_last_100": 33.58,
+    "max_score": 71,
+    "record": 71,
+    "total_episodes": 500,
+    "training_time_seconds": 1381.4284839630127,
+    "device": "cuda"
+}

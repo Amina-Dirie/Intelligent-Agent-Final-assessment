@@ -1,0 +1,13 @@
+{
+    "experiment_name": "nn_var1_4layer",
+    "model_variant": "nn_var1_4layer",
+    "memory_size": 100000,
+    "use_walls": false,
+    "episodes": 500,
+    "average_last_100": 0.06,
+    "max_score": 2,
+    "record": 2,
+    "total_episodes": 500,
+    "training_time_seconds": 1166.362777709961,
+    "device": "cuda"
+}

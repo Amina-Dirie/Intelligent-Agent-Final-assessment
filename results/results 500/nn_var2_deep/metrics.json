@@ -1,0 +1,13 @@
+{
+    "experiment_name": "nn_var2_deep",
+    "model_variant": "nn_var2_deep",
+    "memory_size": 100000,
+    "use_walls": false,
+    "episodes": 500,
+    "average_last_100": 0.11,
+    "max_score": 4,
+    "record": 4,
+    "total_episodes": 500,
+    "training_time_seconds": 1346.541422843933,
+    "device": "cuda"
+}
